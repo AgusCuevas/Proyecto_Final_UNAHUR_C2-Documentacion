@@ -23,7 +23,6 @@ Proyecto Final · Universidad Nacional de Hurlingham
 
 <p align="center"><img src="logo-galacticapp.png" alt="Logo de GalacticApp" width="180"></p>
 
-El logo es un cohete que sale de una órbita: representa al técnico en movimiento y a la empresa que lo sigue desde la oficina. La misma paleta se usa en la web y en la app móvil:
 
 | Color | Hex | Uso |
 |---|---|---|
@@ -105,8 +104,8 @@ El **cliente final** del ISP no usa el sistema directamente: sus datos y reclamo
 | React, React Native, Expo, Material UI, Express, Mongoose, Axios, React Router y jsonwebtoken | MIT |
 | Leaflet y dotenv | BSD-2-Clause |
 | react-leaflet | Hippocratic License 2.1 (permite el uso, con restricciones éticas sobre derechos humanos) |
-| MongoDB Community Server | SSPL (sin restricciones para usarlo como base de datos propia; solo aplica a quien ofrezca MongoDB como servicio a terceros) |
-| Mapas de OpenStreetMap | Datos bajo ODbL: requieren mostrar la atribución, que el mapa ya muestra. Para un uso comercial intensivo conviene un proveedor de mosaicos propio o pago, según la política de uso de los servidores de OSM |
+| MongoDB Community Server | SSPL  |
+| Mapas de OpenStreetMap | Datos bajo ODbL: requieren mostrar la atribución, que el mapa ya muestra. |
 
 ---
 
@@ -232,7 +231,6 @@ La aplicación guarda los datos en **MongoDB**. Para documentar el diseño, el m
 
 ![Diagrama entidad-relación de GalacticApp](der-galacticapp.png)
 
-El script SQL que define estas tablas está en [der-galacticapp.sql](der-galacticapp.sql).
 
 ### Entidades principales
 
