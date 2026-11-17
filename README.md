@@ -1,4 +1,3 @@
-# Proyecto_Final_UNAHUR_C2
 # GalacticApp · Documentación del proyecto
 
 Proyecto Final · Universidad Nacional de Hurlingham
