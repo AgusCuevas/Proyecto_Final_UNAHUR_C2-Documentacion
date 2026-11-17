@@ -261,3 +261,6 @@ No están en el diagrama para mantener el foco en el negocio principal, pero for
 - **Imagen:** fotos de evidencia de los reclamos y de los controles.
 - **Ubicación y punto de recorrido:** la última posición de cada técnico y las posiciones que registró durante cada jornada.
 - **Reporte:** definición guardada de un reporte (fuente, columnas, filtros y resumen), con los roles con los que se comparte.
+
+### Despliegue
+- [Detalle del  despliegue](https://github.com/AgusCuevas/Proyecto_Final_UNAHUR_C2-Documentacion/blob/main/DESPLIEGUE.md)
