@@ -37,17 +37,19 @@ La web tiene modo claro y modo oscuro.
 
 ## 2. Motivación / Qué
 
-GalacticApp centraliza en un solo sistema la gestión de los reclamos de servicio técnico: el alta, la asignación al técnico, el trabajo en la calle y el cierre. Las empresas chicas suelen manejar todo eso con WhatsApp, llamadas y planillas de Excel. El sistema tiene dos partes:
+GalacticApp centraliza en un solo sistema la gestión integral de servicio técnico para proovedores ISP: desde el alta de servicio, la asignación al técnico, el trabajo en la calle y el cierre. Las PyMEs suelen manejar todo eso con WhatsApp, llamadas y planillas de Excel, lo cual complica la operación y extiende los plazos de servicio. 
+
+El sistema se compone de dos partes:
 
 - un **sitio web** para el administrador y el coordinador;
-- una **aplicación móvil** para el técnico en la calle.
+- una **aplicación móvil** para el personal de calle.
 
 ### ¿Cuáles son los problemas más importantes que resolvimos?
 
 1. **Falta de visibilidad del trabajo en la calle.** El coordinador ve en un mapa dónde está cada técnico con jornada activa y en qué estado está cada reclamo: abierto, asignado, en progreso, bloqueado o finalizado. También puede revisar el recorrido que hizo un técnico en un día.
 2. **Reclamos dispersos en canales informales.** Cada reclamo queda registrado con su cliente, tipo, prioridad, zona, fecha programada, técnico asignado e historial. Ya no depende de mensajes sueltos.
-3. **Trabajo sin evidencia.** Para finalizar un reclamo, el técnico tiene que escribir un comentario sobre el trabajo realizado y adjuntar al menos una foto. Si lo bloquea, tiene que indicar el motivo.
-4. **Falta de control del vehículo corporativo.** Al iniciar y al cerrar cada jornada, el técnico registra el kilometraje, el nivel de combustible, el estado del vehículo y 4 fotos. El sistema no acepta un kilometraje menor que el último registrado.
+3. **Trabajo sin evidencia.** Para finalizar un reclamo, el técnico tiene que escribir o relatar por voz, un comentario sobre el trabajo realizado y adjuntar al menos una foto. Si lo bloquea, tiene que indicar el motivo.
+4. **Falta de control del vehículo corporativo.** Al iniciar y al cerrar cada jornada, el técnico con vehículo asigando por la empresa, registra el kilometraje, el nivel de combustible y el estado del vehículo con 4 fotos. El sistema no acepta un kilometraje menor que el último registrado y no se puede omitir las fotos.
 5. **Gestión sin datos.** El administrador y el coordinador arman reportes propios (fuente de datos, columnas, filtros y resúmenes), los guardan, los comparten con otro rol y los exportan a CSV. Hay plantillas listas, como "Reclamos por técnico", "Tiempo de resolución por tipo" o "Productividad por técnico".
 6. **Zonas sin señal.** La app móvil guarda el recorrido del técnico en el teléfono y lo envía cuando hay Wi-Fi, así no se pierde y no gasta datos móviles.
 
@@ -58,7 +60,7 @@ En el servicio técnico local, la oficina, la calle y el domicilio del cliente f
 - los reclamos se pierden o se duplican entre conversaciones;
 - no queda registro del rendimiento de cada técnico ni del uso de los vehículos.
 
-Las soluciones profesionales de gestión de servicio de campo existen, pero son caras y complejas para una PyME. GalacticApp ofrece lo esencial de esas herramientas, adaptado a la escala y al presupuesto de una empresa chica.
+Las soluciones profesionales de gestión de servicio de campo existen, pero no contemplan la totalidad de las funciones, son caras y ademas complejas para una PyME. GalacticApp ofrece lo esencial de esas herramientas, adaptado a la escala y al presupuesto de una PyME.
 
 ### ¿Qué diferencial aporta frente a soluciones similares?
 
