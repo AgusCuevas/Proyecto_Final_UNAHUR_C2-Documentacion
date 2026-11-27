@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1466" height="1532" viewBox="0 0 1466 1532" role="img" aria-labelledby="t d">
+<title id="t">Diagrama de Gantt de GalacticApp</title>
+<desc id="d">Tareas del proyecto GalacticApp por sprint, del 19 de agosto al 18 de noviembre de 2026, coloreadas por área, con sus puntos de esfuerzo y los hitos principales.</desc>
+<style>
+  text { font-family: "Segoe UI", Arial, sans-serif; fill: #172b3a; }
+  .titulo { font-size: 30px; font-weight: 700; }
+  .subtitulo { font-size: 15px; fill: #526477; }
+  .sprint { font-size: 15px; font-weight: 700; }
+  .fechas { font-size: 13px; fill: #526477; }
+  .tarea { font-size: 13.5px; fill: #263a4a; }
+  .puntos { font-size: 11.5px; font-weight: 700; fill: #ffffff; }
+  .eje { font-size: 12px; fill: #526477; }
+  .leyenda { font-size: 13px; fill: #405363; }
+  .hito { font-size: 12.5px; font-weight: 700; fill: #172b3a; }
+</style>
+<rect width="1466" height="1532" fill="#f6f8fa"/>
+<rect width="1466" height="10" fill="#38a3a5"/>
+<text x="40" y="58" class="titulo">GalacticApp · Planificación por sprints</text>
+<text x="40" y="84" class="subtitulo">Proyecto Final UNaHur · 19 de agosto al 18 de noviembre de 2026 · el número de cada barra son los puntos de esfuerzo</text>
+<rect x="40" y="104" width="14" height="14" rx="3" fill="#e5534b"/>
+<text x="60" y="116" class="leyenda">Documentación</text>
+<rect x="184.8" y="104" width="14" height="14" rx="3" fill="#e8912d"/>
+<text x="204.8" y="116" class="leyenda">Arquitectura</text>
+<rect x="322.0" y="104" width="14" height="14" rx="3" fill="#2f9e6b"/>
+<text x="342.0" y="116" class="leyenda">Frontend</text>
+<rect x="428.8" y="104" width="14" height="14" rx="3" fill="#c9a227"/>
+<text x="448.8" y="116" class="leyenda">Backend</text>
+<rect x="528.0" y="104" width="14" height="14" rx="3" fill="#6b7c93"/>
+<text x="548.0" y="116" class="leyenda">Mobile</text>
+<path d="M626.6 104 L633.6 111 L626.6 118 L619.6 111 Z" fill="#172b3a"/>
+<text x="641.6" y="116" class="leyenda">Hito</text>
+<rect x="400" y="140" width="966.0" height="1322" rx="8" fill="#ffffff" stroke="#d7e0e7"/>
+<rect x="557.5" y="141" width="147.0" height="1320" fill="#f1f5f8"/>
+<rect x="925.0" y="141" width="147.0" height="1320" fill="#f1f5f8"/>
+<rect x="1219.0" y="141" width="147.0" height="1320" fill="#f1f5f8"/>
+<line x1="452.5" y1="141" x2="452.5" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="452.5" y="132" class="eje" text-anchor="middle">24/08</text>
+<line x1="526.0" y1="141" x2="526.0" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="526.0" y="132" class="eje" text-anchor="middle">31/08</text>
+<line x1="599.5" y1="141" x2="599.5" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="599.5" y="132" class="eje" text-anchor="middle">07/09</text>
+<line x1="673.0" y1="141" x2="673.0" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="673.0" y="132" class="eje" text-anchor="middle">14/09</text>
+<line x1="746.5" y1="141" x2="746.5" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="746.5" y="132" class="eje" text-anchor="middle">21/09</text>
+<line x1="820.0" y1="141" x2="820.0" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="820.0" y="132" class="eje" text-anchor="middle">28/09</text>
+<line x1="893.5" y1="141" x2="893.5" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="893.5" y="132" class="eje" text-anchor="middle">05/10</text>
+<line x1="967.0" y1="141" x2="967.0" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="967.0" y="132" class="eje" text-anchor="middle">12/10</text>
+<line x1="1040.5" y1="141" x2="1040.5" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="1040.5" y="132" class="eje" text-anchor="middle">19/10</text>
+<line x1="1114.0" y1="141" x2="1114.0" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="1114.0" y="132" class="eje" text-anchor="middle">26/10</text>
+<line x1="1187.5" y1="141" x2="1187.5" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="1187.5" y="132" class="eje" text-anchor="middle">02/11</text>
+<line x1="1261.0" y1="141" x2="1261.0" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="1261.0" y="132" class="eje" text-anchor="middle">09/11</text>
+<line x1="1334.5" y1="141" x2="1334.5" y2="1460" stroke="#e6ecf0" stroke-width="1"/>
+<text x="1334.5" y="132" class="eje" text-anchor="middle">16/11</text>
+<text x="40" y="192" class="sprint">Sprint 1</text>
+<text x="384" y="192" class="fechas" text-anchor="end">19/08 – 02/09</text>
+<line x1="40" y1="200" x2="384" y2="200" stroke="#d7e0e7"/>
+<rect x="400.0" y="180" width="157.5" height="14" rx="7" fill="#38a3a5"/>
+<text x="56" y="221" class="tarea">Documentación para la prueba de concepto</text>
+<rect x="402.0" y="208" width="153.5" height="18" rx="5" fill="#e5534b"/>
+<text x="547.5" y="221" class="puntos" text-anchor="end">3</text>
+<text x="56" y="247" class="tarea">Reunión con el usuario</text>
+<rect x="402.0" y="234" width="153.5" height="18" rx="5" fill="#e5534b"/>
+<text x="547.5" y="247" class="puntos" text-anchor="end">3</text>
+<text x="56" y="273" class="tarea">Definir historias de usuario</text>
+<rect x="402.0" y="260" width="153.5" height="18" rx="5" fill="#e5534b"/>
+<text x="547.5" y="273" class="puntos" text-anchor="end">3</text>
+<text x="56" y="299" class="tarea">Definir arquitectura y lenguajes</text>
+<rect x="402.0" y="286" width="153.5" height="18" rx="5" fill="#e8912d"/>
+<text x="547.5" y="299" class="puntos" text-anchor="end">1</text>
+<text x="56" y="325" class="tarea">Implementar Docker en el proyecto</text>
+<rect x="402.0" y="312" width="153.5" height="18" rx="5" fill="#e8912d"/>
+<text x="547.5" y="325" class="puntos" text-anchor="end">3</text>
+<text x="56" y="351" class="tarea">Creación de repositorios en GitHub</text>
+<rect x="402.0" y="338" width="153.5" height="18" rx="5" fill="#e8912d"/>
+<text x="547.5" y="351" class="puntos" text-anchor="end">1</text>
+<text x="40" y="390" class="sprint">Sprint 2</text>
+<text x="384" y="390" class="fechas" text-anchor="end">03/09 – 16/09</text>
+<line x1="40" y1="398" x2="384" y2="398" stroke="#d7e0e7"/>
+<rect x="557.5" y="378" width="147.0" height="14" rx="7" fill="#38a3a5"/>
+<text x="56" y="419" class="tarea">Inicio de proyecto (front)</text>
+<rect x="559.5" y="406" width="143.0" height="18" rx="5" fill="#2f9e6b"/>
+<text x="694.5" y="419" class="puntos" text-anchor="end">2</text>
+<text x="56" y="445" class="tarea">Pantalla de login web</text>
+<rect x="559.5" y="432" width="143.0" height="18" rx="5" fill="#2f9e6b"/>
+<text x="694.5" y="445" class="puntos" text-anchor="end">2</text>
+<text x="56" y="471" class="tarea">ABM para la asignación de técnicos</text>
+<rect x="559.5" y="458" width="143.0" height="18" rx="5" fill="#2f9e6b"/>
+<text x="694.5" y="471" class="puntos" text-anchor="end">2</text>
+<text x="56" y="497" class="tarea">Preparar prueba de concepto</text>
+<rect x="559.5" y="484" width="143.0" height="18" rx="5" fill="#e5534b"/>
+<text x="694.5" y="497" class="puntos" text-anchor="end">5</text>
+<text x="56" y="523" class="tarea">Pantalla principal del técnico (web)</text>
+<rect x="559.5" y="510" width="143.0" height="18" rx="5" fill="#2f9e6b"/>
+<text x="694.5" y="523" class="puntos" text-anchor="end">3</text>
+<text x="56" y="549" class="tarea">Google Maps con la dirección del cliente</text>
+<rect x="559.5" y="536" width="143.0" height="18" rx="5" fill="#2f9e6b"/>
+<text x="694.5" y="549" class="puntos" text-anchor="end">3</text>
+<text x="40" y="588" class="sprint">Sprint 3</text>
+<text x="384" y="588" class="fechas" text-anchor="end">17/09 – 07/10</text>
+<line x1="40" y1="596" x2="384" y2="596" stroke="#d7e0e7"/>
+<rect x="704.5" y="576" width="220.5" height="14" rx="7" fill="#38a3a5"/>
+<text x="56" y="617" class="tarea">Diagrama de arquitectura</text>
+<rect x="706.5" y="604" width="216.5" height="18" rx="5" fill="#e5534b"/>
+<text x="915.0" y="617" class="puntos" text-anchor="end">5</text>
+<text x="56" y="643" class="tarea">Presentación de la prueba de concepto</text>
+<rect x="706.5" y="630" width="216.5" height="18" rx="5" fill="#e5534b"/>
+<text x="915.0" y="643" class="puntos" text-anchor="end">2</text>
+<text x="56" y="669" class="tarea">Pantalla principal del admin</text>
+<rect x="706.5" y="656" width="216.5" height="18" rx="5" fill="#2f9e6b"/>
+<text x="915.0" y="669" class="puntos" text-anchor="end">2</text>
+<text x="56" y="695" class="tarea">ABM de clientes</text>
+<rect x="706.5" y="682" width="216.5" height="18" rx="5" fill="#2f9e6b"/>
+<text x="915.0" y="695" class="puntos" text-anchor="end">2</text>
+<text x="56" y="721" class="tarea">ABM de técnicos</text>
+<rect x="706.5" y="708" width="216.5" height="18" rx="5" fill="#2f9e6b"/>
+<text x="915.0" y="721" class="puntos" text-anchor="end">2</text>
+<text x="56" y="747" class="tarea">ABM de coordinadores</text>
+<rect x="706.5" y="734" width="216.5" height="18" rx="5" fill="#2f9e6b"/>
+<text x="915.0" y="747" class="puntos" text-anchor="end">2</text>
+<text x="56" y="773" class="tarea">Carga de evidencia por reclamo finalizado (web)</text>
+<rect x="706.5" y="760" width="216.5" height="18" rx="5" fill="#2f9e6b"/>
+<text x="915.0" y="773" class="puntos" text-anchor="end">2</text>
+<text x="56" y="799" class="tarea">Detalle de cada reclamo</text>
+<rect x="706.5" y="786" width="216.5" height="18" rx="5" fill="#2f9e6b"/>
+<text x="915.0" y="799" class="puntos" text-anchor="end">2</text>
+<text x="40" y="838" class="sprint">Sprint 4</text>
+<text x="384" y="838" class="fechas" text-anchor="end">08/10 – 21/10</text>
+<line x1="40" y1="846" x2="384" y2="846" stroke="#d7e0e7"/>
+<rect x="925.0" y="826" width="147.0" height="14" rx="7" fill="#38a3a5"/>
+<text x="56" y="867" class="tarea">Base de datos: usuarios, clientes y reclamos</text>
+<rect x="927.0" y="854" width="143.0" height="18" rx="5" fill="#c9a227"/>
+<text x="1062.0" y="867" class="puntos" text-anchor="end">3</text>
+<text x="56" y="893" class="tarea">Endpoint de autenticación</text>
+<rect x="927.0" y="880" width="143.0" height="18" rx="5" fill="#c9a227"/>
+<text x="1062.0" y="893" class="puntos" text-anchor="end">3</text>
+<text x="56" y="919" class="tarea">CRUD de reclamos</text>
+<rect x="927.0" y="906" width="143.0" height="18" rx="5" fill="#c9a227"/>
+<text x="1062.0" y="919" class="puntos" text-anchor="end">2</text>
+<text x="56" y="945" class="tarea">CRUD de coordinadores</text>
+<rect x="927.0" y="932" width="143.0" height="18" rx="5" fill="#c9a227"/>
+<text x="1062.0" y="945" class="puntos" text-anchor="end">2</text>
+<text x="56" y="971" class="tarea">CRUD de técnicos</text>
+<rect x="927.0" y="958" width="143.0" height="18" rx="5" fill="#c9a227"/>
+<text x="1062.0" y="971" class="puntos" text-anchor="end">2</text>
+<text x="56" y="997" class="tarea">CRUD de clientes</text>
+<rect x="927.0" y="984" width="143.0" height="18" rx="5" fill="#c9a227"/>
+<text x="1062.0" y="997" class="puntos" text-anchor="end">2</text>
+<text x="56" y="1023" class="tarea">CRUD de vehículos</text>
+<rect x="927.0" y="1010" width="143.0" height="18" rx="5" fill="#c9a227"/>
+<text x="1062.0" y="1023" class="puntos" text-anchor="end">2</text>
+<text x="56" y="1049" class="tarea">Conexión del front con el back</text>
+<rect x="927.0" y="1036" width="143.0" height="18" rx="5" fill="#c9a227"/>
+<text x="1062.0" y="1049" class="puntos" text-anchor="end">3</text>
+<text x="40" y="1088" class="sprint">Sprint 5</text>
+<text x="384" y="1088" class="fechas" text-anchor="end">22/10 – 04/11</text>
+<line x1="40" y1="1096" x2="384" y2="1096" stroke="#d7e0e7"/>
+<rect x="1072.0" y="1076" width="147.0" height="14" rx="7" fill="#38a3a5"/>
+<text x="56" y="1117" class="tarea">Inicio de proyecto (mobile)</text>
+<rect x="1074.0" y="1104" width="143.0" height="18" rx="5" fill="#6b7c93"/>
+<text x="1209.0" y="1117" class="puntos" text-anchor="end">5</text>
+<text x="56" y="1143" class="tarea">Pantalla de login mobile</text>
+<rect x="1074.0" y="1130" width="143.0" height="18" rx="5" fill="#6b7c93"/>
+<text x="1209.0" y="1143" class="puntos" text-anchor="end">3</text>
+<text x="56" y="1169" class="tarea">Pantalla principal del técnico (mobile)</text>
+<rect x="1074.0" y="1156" width="143.0" height="18" rx="5" fill="#6b7c93"/>
+<text x="1209.0" y="1169" class="puntos" text-anchor="end">3</text>
+<text x="56" y="1195" class="tarea">Carga de evidencia por reclamo finalizado (mobile)</text>
+<rect x="1074.0" y="1182" width="143.0" height="18" rx="5" fill="#6b7c93"/>
+<text x="1209.0" y="1195" class="puntos" text-anchor="end">2</text>
+<text x="56" y="1221" class="tarea">Google Maps desde mobile</text>
+<rect x="1074.0" y="1208" width="143.0" height="18" rx="5" fill="#6b7c93"/>
+<text x="1209.0" y="1221" class="puntos" text-anchor="end">3</text>
+<text x="56" y="1247" class="tarea">Técnico activo o inactivo</text>
+<rect x="1074.0" y="1234" width="143.0" height="18" rx="5" fill="#6b7c93"/>
+<text x="1209.0" y="1247" class="puntos" text-anchor="end">2</text>
+<text x="56" y="1273" class="tarea">Formulario de datos del vehículo</text>
+<rect x="1074.0" y="1260" width="143.0" height="18" rx="5" fill="#6b7c93"/>
+<text x="1209.0" y="1273" class="puntos" text-anchor="end">2</text>
+<text x="40" y="1312" class="sprint">Sprint 6</text>
+<text x="384" y="1312" class="fechas" text-anchor="end">05/11 – 18/11</text>
+<line x1="40" y1="1320" x2="384" y2="1320" stroke="#d7e0e7"/>
+<rect x="1219.0" y="1300" width="147.0" height="14" rx="7" fill="#38a3a5"/>
+<text x="56" y="1341" class="tarea">Servidor en Oracle Cloud (VPS)</text>
+<rect x="1221.0" y="1328" width="143.0" height="18" rx="5" fill="#e8912d"/>
+<text x="1356.0" y="1341" class="puntos" text-anchor="end">8</text>
+<text x="56" y="1367" class="tarea">Guardado de imágenes en S3</text>
+<rect x="1221.0" y="1354" width="143.0" height="18" rx="5" fill="#c9a227"/>
+<text x="1356.0" y="1367" class="puntos" text-anchor="end">3</text>
+<text x="56" y="1393" class="tarea">Datos de conexión del cliente</text>
+<rect x="1221.0" y="1380" width="143.0" height="18" rx="5" fill="#c9a227"/>
+<text x="1356.0" y="1393" class="puntos" text-anchor="end">3</text>
+<text x="56" y="1419" class="tarea">Reportes para el administrador</text>
+<rect x="1221.0" y="1406" width="143.0" height="18" rx="5" fill="#2f9e6b"/>
+<text x="1356.0" y="1419" class="puntos" text-anchor="end">5</text>
+<text x="56" y="1445" class="tarea">Documentación final</text>
+<rect x="1221.0" y="1432" width="143.0" height="18" rx="5" fill="#e5534b"/>
+<text x="1356.0" y="1445" class="puntos" text-anchor="end">2</text>
+<line x1="925.0" y1="141" x2="925.0" y2="1460" stroke="#172b3a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M925.0 1466 L933.0 1474 L925.0 1482 L917.0 1474 Z" fill="#172b3a"/>
+<text x="925.0" y="1502" class="hito" text-anchor="middle">Prueba de concepto</text>
+<text x="925.0" y="1518" class="eje" text-anchor="middle">07/10</text>
+<line x1="1072.0" y1="141" x2="1072.0" y2="1460" stroke="#172b3a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M1072.0 1466 L1080.0 1474 L1072.0 1482 L1064.0 1474 Z" fill="#172b3a"/>
+<text x="1072.0" y="1502" class="hito" text-anchor="middle">Front y back conectados</text>
+<text x="1072.0" y="1518" class="eje" text-anchor="middle">21/10</text>
+<line x1="1366.0" y1="141" x2="1366.0" y2="1460" stroke="#172b3a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M1366.0 1466 L1374.0 1474 L1366.0 1482 L1358.0 1474 Z" fill="#172b3a"/>
+<text x="1366.0" y="1502" class="hito" text-anchor="middle">Aplicación publicada</text>
+<text x="1366.0" y="1518" class="eje" text-anchor="middle">18/11</text>
+</svg>
