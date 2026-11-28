@@ -150,7 +150,6 @@ El **cliente final** del ISP no usa el sistema directamente: sus datos y reclamo
 - Portal de autogestión para que el cliente final cargue y siga sus reclamos, con encuesta de satisfacción.
 - Notificaciones push al técnico ante una urgencia o una reasignación.
 - Optimización automática de rutas y sugerencia del técnico más cercano.
-- Funcionamiento sin conexión de toda la app móvil. Hoy solo el recorrido se guarda sin señal; finalizar un reclamo o una jornada requiere conexión.
 - Registro de materiales usados y de mediciones técnicas (por ejemplo, la potencia de la señal).
 
 ---
